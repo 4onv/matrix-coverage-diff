@@ -1,0 +1,30 @@
+{
+  "os": [
+    "linux",
+    "windows"
+  ],
+  "node": [
+    22,
+    24
+  ],
+  "exclude": [
+    {
+      "os": "windows",
+      "node": 22
+    }
+  ],
+  "include": [
+    {
+      "channel": "stable"
+    },
+    {
+      "os": "linux",
+      "channel": "preview"
+    },
+    {
+      "os": "windows",
+      "node": 22,
+      "channel": "legacy"
+    }
+  ]
+}
